@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Glassmorphism CSS Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <main class="container">
+      <header>
+        <h1>Glassmorphism <span>CSS Generator</span></h1>
+        <p>
+          Design frosted-glass UI cards and copy production-ready CSS instantly.
+        </p>
+      </header>
+      <div class="workspace">
+      <!-- Live Preview Section -->
+      <section class="preview-area">
+        <div class="glass-card" id="glassCard">
+          <div class="card-badge">LIVE PREVIEW</div>
+          <h2>Frosted Glass Card</h2>
+          <p>Adjust the sliders to customize blur, transparency, border, and tint in real time.</p>
+          <div class="card-footer">
+            <span>backdrop-filter</span>
+            <span>CSS3</span>
+          </div>
+        </div>
+      </section>
+      <section class="controls-panel">
+        <div class="presets">
+          <button class="preset-btn" data-preset="dark">Dark Frost</button>
+          <button class="preset-btn" data-preset="blue">Blue Mist</button>
+          <button class="preset-btn" data-preset="light">Soft White</button>
+          <button class="preset-btn accent" id="randomBtn">Randomize</button>
+        </div>
+
+        <div class="control-group">
+          <div class="label-row">
+            <label for="blurRange">Blur</label>
+            <span id="blurValue">14px</span>
+          </div>
+          <input type="range" id="blurRange" min="0" max="30" value="14" />
+        </div>
+
+        <div class="control-group">
+          <div class="label-row">
+            <label for="opacityRange">Transparency</label>
+            <span id="opacityValue">0.15</span>
+          </div>
+          <input type="range" id="opacityRange" min="0" max="1" step="0.01" value="0.15" />
+        </div>
+
+        <div class="control-group">
+          <div class="label-row">
+            <label for="radiusRange">Border Radius</label>
+            <span id="radiusValue">20px</span>
+          </div>
+          <input type="range" id="radiusRange" min="0" max="40" value="20" />
+        </div>
+
+        <div class="control-group">
+          <div class="label-row">
+            <label for="borderRange">Border Opacity</label>
+            <span id="borderValue">0.20</span>
+          </div>
+          <input type="range" id="borderRange" min="0" max="1" step="0.01" value="0.20" />
+        </div>
+
+        <div class="control-group color-row">
+          <label for="colorPicker">Glass Tint Color</label>
+          <input type="color" id="colorPicker" value="#1e293b" />
+        </div>
+
+        <!-- Generated Code Output -->
+        <div class="code-box">
+          <div class="code-header">
+            <span>Generated CSS</span>
+            <button id="copyBtn">Copy CSS</button>
+          </div>
+          <pre><code id="cssOutput"></code></pre>
+        </div>
+      </section>
+    </div>
+
+
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
